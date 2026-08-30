@@ -1,0 +1,34 @@
+.doodle-menu-box {
+    padding: 10px;
+    spacing: 10px;
+    max-width: 380px;
+}
+
+.doodle-header-title {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.doodle-image-container {
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 6px;
+    margin: 6px 0;
+}
+
+.doodle-title-label {
+    font-weight: bold;
+    font-size: 1.05em;
+    margin-top: 4px;
+}
+
+.doodle-list-item {
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.doodle-list-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}

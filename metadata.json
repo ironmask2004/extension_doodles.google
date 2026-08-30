@@ -1,0 +1,15 @@
+{
+  "name": "Google Doodles",
+  "description": "Displays the latest Google Doodles in your GNOME top bar with preview images and quick links.",
+  "uuid": "google-doodles@extension.local",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "url": "https://doodles.google",
+  "version": 1
+}
